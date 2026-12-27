@@ -6,16 +6,19 @@
 .badges {
   display: grid;
   grid-template-columns: repeat(9, auto);
-  grid-template-rows: 90px 1fr 1fr;
+  grid-template-rows: 90px 50px 10px;
   gap: 1em;
   align-items: center;
-  justify-items: center;
-  justify-content: center;
+  justify-items: end;
   margin: 4em;
 }
 
-.badges-header {
+.pm-font {
   font-family: 'Permanent Marker', Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+
+.badges-header {
   font-size: 44px;
   justify-self: flex-start;
   grid-column: 2 / span 8;
@@ -23,7 +26,6 @@
 
 .badges h3 {
   grid-column-start: 1;
-  font-family: 'Permanent Marker', Arial, Helvetica, sans-serif;
   color: #5E5D5D;
 }
 .square {
@@ -36,4 +38,8 @@
 
 .badge-info {
   color: #5E5D5D;
+}
+
+.badge-details button {
+  border: none;
 }
