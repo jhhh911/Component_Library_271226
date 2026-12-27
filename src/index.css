@@ -1,0 +1,39 @@
+/* * {
+  border: 1px solid red;
+} */
+
+
+.badges {
+  display: grid;
+  grid-template-columns: repeat(9, auto);
+  grid-template-rows: 90px 1fr 1fr;
+  gap: 1em;
+  align-items: center;
+  justify-items: center;
+  justify-content: center;
+  margin: 4em;
+}
+
+.badges-header {
+  font-family: 'Permanent Marker', Arial, Helvetica, sans-serif;
+  font-size: 44px;
+  justify-self: flex-start;
+  grid-column: 2 / span 8;
+}
+
+.badges h3 {
+  grid-column-start: 1;
+  font-family: 'Permanent Marker', Arial, Helvetica, sans-serif;
+  color: #5E5D5D;
+}
+.square {
+  grid-row: 2;
+}
+
+.pill {
+  grid-row: 3;
+}
+
+.badge-info {
+  color: #5E5D5D;
+}
